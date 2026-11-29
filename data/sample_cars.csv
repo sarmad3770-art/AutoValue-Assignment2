@@ -1,0 +1,13 @@
+brand,year,mileage_km,fuel,transmission,price_pkr
+Toyota,2018,72000,Petrol,Automatic,2850000
+Honda,2017,85000,Petrol,Manual,2450000
+Suzuki,2020,45000,Petrol,Manual,1650000
+Kia,2021,38000,Petrol,Automatic,3450000
+Hyundai,2019,61000,Petrol,Automatic,2750000
+Toyota,2015,120000,Petrol,Automatic,2050000
+Honda,2020,50000,Hybrid,Automatic,3650000
+Suzuki,2016,98000,Petrol,Manual,1150000
+Kia,2022,29000,Petrol,Automatic,3900000
+Hyundai,2016,105000,Petrol,Manual,1450000
+Toyota,2019,56000,Petrol,Automatic,3150000
+Honda,2018,68000,Petrol,Automatic,2950000
